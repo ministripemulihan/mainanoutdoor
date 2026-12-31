@@ -1,0 +1,74 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Karya Likas | Mainan Outdoor Surabaya</title>
+<meta name="description" content="Mainan outdoor anak di Surabaya: ayunan, jungkitan, perosotan. Bisa custom, pesan lewat WhatsApp.">
+<style>
+:root{color-scheme:light;--bg:#fbf8f4;--card:#fff;--ink:#1a1512;--mut:#6f645e;--line:#ecdfd3;--or:#ff4d0a;--grad:linear-gradient(90deg,#ff4d0a,#ff9a1f);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b0a0a;--card:#161415;--ink:#f7f4f2;--mut:#a9a09b;--line:#2d2826}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b0a0a;--card:#161415;--ink:#f7f4f2;--mut:#a9a09b;--line:#2d2826}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:14px}section{margin:44px 0;scroll-margin-top:14px}
+h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.08;letter-spacing:-.03em;margin:30px 0 14px;font-weight:800}h2{font-size:clamp(1.5rem,4vw,2.2rem);margin:0 0 14px;line-height:1.2}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}nav b{margin-right:auto;font-size:1.15rem}
+button,.btn,input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+button,.btn{cursor:pointer;font-weight:700;text-decoration:none;display:inline-block}.hot,[aria-pressed=true].chip{background:var(--grad);border-color:transparent;color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;align-items:center}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.p{padding:8px;display:flex;flex-direction:column;gap:6px}.p img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;cursor:zoom-in}.p b{flex:1;line-height:1.3}
+.sw{width:42px;height:42px;border-radius:50%;padding:0}.sw[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+input[type=number]{width:100%}label{font-weight:700;display:block;margin-top:12px}
+svg{width:100%;background:linear-gradient(#cdeaff 78%,#86c765 78%);border-radius:14px}
+.hero img{width:100%;height:100%;object-fit:cover;border-radius:16px;aspect-ratio:3/4}
+.fab{position:fixed;right:16px;bottom:16px;margin-bottom:env(safe-area-inset-bottom,0px);background:#1fb85a;color:#fff;border-radius:40px;padding:14px 20px;font-weight:800;text-decoration:none}
+dialog{border:0;border-radius:18px;padding:10px;background:var(--card);color:var(--ink);max-width:min(92vw,460px)}dialog img{width:100%;max-height:70vh;object-fit:contain}
+@media(max-width:600px){h1{margin-top:18px}section{margin:30px 0}nav b{width:100%}}
+.mut{color:var(--mut)}footer{padding-bottom:80px}
+</style></head><body><div class="wrap">
+<nav class="box"><b>Karya <span style="color:var(--or)">Likas</span></b><a class="btn" href="#katalog">Katalog</a><a class="btn hot" href="#rancang">Rancang</a><button id="tema" aria-label="Ganti tema terang atau gelap">◐</button></nav>
+<header class="two"><div><h1>Mainan outdoor<br><span style="color:var(--or)">sesuai keinginan Anda</span></h1>
+<p class="mut">Ayunan, jungkitan, perosotan, dan set outdoor dari Surabaya. Pilih warna, ukuran, dan bahan, lalu kirim lewat WhatsApp.</p>
+<div class="row"><a class="btn hot wa" data-t="Ayunan">Saya butuh custom ayunan</a><a class="btn wa" data-t="Jungkitan">Custom jungkitan</a><a class="btn wa" data-t="Set outdoor">Custom outdoor</a></div></div>
+<div class="box hero two" id="hero" style="grid-template-columns:1fr 1fr 1fr;gap:8px;padding:8px"></div></header>
+<section id="rancang"><h2>Simulasi custom</h2><div class="two">
+<div class="box"><svg id="view" viewBox="0 0 320 220" role="img" aria-label="Pratinjau rancangan"></svg><p id="info" class="mut"></p><p class="mut">Gambar hanya ilustrasi. Bentuk akhir dikonfirmasi lewat WhatsApp.</p></div>
+<div class="box"><div class="row" id="jenis"></div>
+<label>Warna (boleh pilih beberapa)</label><div class="row" id="warna"></div>
+<label>Ukuran (cm)</label><div class="row" style="flex-wrap:nowrap"><input id="P" type="number" min="50" value="200" aria-label="Panjang"><input id="L" type="number" min="30" value="120" aria-label="Lebar"><input id="T" type="number" min="30" value="200" aria-label="Tinggi"></div><small class="mut">Panjang, lebar, tinggi</small>
+<label>Bahan</label><div class="row" id="bahan"></div>
+<label for="note">Catatan</label><input id="note" style="width:100%" placeholder="Contoh: pakai atap, 2 dudukan">
+<p><a class="btn hot" id="kirim" target="_blank" rel="noopener">Kirim rancangan ke WhatsApp</a></p></div></div></section>
+<section id="katalog"><h2>Produk kami</h2><div class="row" id="filter"></div><div class="grid" id="list"></div>
+<p class="box">Harga tercatat: AY-101 Rp 4.000.000, Peluncur 1017 dan 1018 Rp 150.000.000. Produk lain, tanyakan lewat WhatsApp.</p></section>
+<footer class="two"><div class="box"><b>Toko Karya Likas Ganadi Cayadi</b><br>Jl. Dupak Rukun No. 30-34, Surabaya<br>HP/WA 081230092229<br>Telp 031 3550305<br>likasganafi@yahoo.com</div>
+<div class="box"><b>Statistik pengunjung</b><br>1 pengunjung online<br>0 member online<br>479.712 total kunjungan<br><small class="mut">Angka tetap dari situs lama.</small></div>
+<div class="box"><b>Ruang iklan</b><br><a href="http://seventhsite.com" target="_blank" rel="noopener">Seventhsite</a><br><a href="http://seventhsoft.net" target="_blank" rel="noopener">Seventhsoft</a><br><a href="http://milliehuang.com" target="_blank" rel="noopener">Millie Huang</a></div></footer></div>
+<a class="fab wa" data-t="">WhatsApp</a><dialog id="dlg"><img id="big" alt=""><form method="dialog"><button>Tutup</button></form></dialog>
+<script src="produk.js"></script>
+<script>
+const $=i=>document.getElementById(i),url=t=>"https://wa.me/6281230092229?text="+encodeURIComponent(t);
+document.querySelectorAll(".wa").forEach(a=>{const t=a.dataset.t;a.target="_blank";a.rel="noopener";a.href=url(t?`Halo Karya Likas, saya butuh custom ${t.toLowerCase()}.\nUkuran (P x L x T):\nBahan:\nWarna:`:"Halo Karya Likas, saya mau bertanya.")});
+const C={Merah:"#d92b27",Kuning:"#ffc414",Hijau:"#35a83a",Biru:"#1667c9","Biru muda":"#37b6e8",Oranye:"#ff6a13",Pink:"#ef6c9c",Putih:"#f4f4f4",Hitam:"#222"};
+const J=["Ayunan","Jungkitan","Set outdoor"],B=["Pipa besi","Hollow galvanis","Fiber","Kayu","Minta saran"];
+let jenis=J[0],warna=["Merah","Kuning","Hijau","Biru"],bahan=["Pipa besi"],kat="Semua";
+const chip=(v,on,k,s="chip",st="")=>`<button class="${s}" data-k="${k}" data-v="${v}" aria-pressed="${on}" ${st}>${s=="sw"?"":v}</button>`;
+function seg(x1,y1,x2,y2,w=8){const c=warna,n=Math.max(c.length,4);let s="";for(let i=0;i<n;i++){const a=i/n,b=(i+1)/n;s+=`<line x1="${x1+(x2-x1)*a}" y1="${y1+(y2-y1)*a}" x2="${x1+(x2-x1)*b}" y2="${y1+(y2-y1)*b}" stroke="${C[c[i%c.length]]}" stroke-width="${w}" stroke-linecap="round"/>`}return s}
+function draw(){const P=+$("P").value||200,T=+$("T").value||200,w=Math.min(230,Math.max(90,P*.8)),h=Math.min(140,Math.max(50,T*.6)),x=160-w/2,r=x+w,y=185-h,col=i=>C[warna[i%warna.length]];let s="";
+if(jenis=="Ayunan"){s=seg(x-18,188,x,y)+seg(x,y,x+18,188)+seg(r-18,188,r,y)+seg(r,y,r+18,188)+seg(x,y,r,y);[x+w*.32,x+w*.68].forEach((m,i)=>s+=`<path d="M${m-13} ${y}V160M${m+13} ${y}V160" stroke="#555" stroke-width="2"/><rect x="${m-18}" y="158" width="36" height="9" rx="4" fill="${col(i)}"/>`)}
+else if(jenis=="Jungkitan"){const d=h*.3;s=seg(160,150,135,188)+seg(160,150,185,188)+seg(x,150+d,r,150-d,11)+seg(x+22,150+d*.75,x+22,128+d*.75,5)+seg(r-22,150-d*.75,r-22,128-d*.75,5)}
+else{const m=x+w*.45,f=185-h*.5;s=seg(x,188,x,y)+seg(m,188,m,y)+seg(x,f,m,f)+`<path d="M${x-12} ${y}L${(x+m)/2} ${y-30}L${m+12} ${y}Z" fill="${col(0)}"/><path d="M${m} ${f}Q${m+35} ${f} ${(m+r)/2} ${(f+185)/2}T${r} 184" stroke="${col(1)}" stroke-width="15" fill="none" stroke-linecap="round"/>`;for(let i=1;i<6;i++)s+=seg(x-24+i*4,188-(188-f)*i/6,x,188-(188-f)*i/6,4);for(let i=1;i<5;i++)s+=seg(x+(m-x)*i/5,f,x+(m-x)*i/5,f-24,3);s+=seg(x,f-24,m,f-24,4)}
+$("view").innerHTML=s;const u=`${$("P").value} x ${$("L").value} x ${$("T").value} cm`;$("info").textContent=`${jenis}, ${u}`;
+$("kirim").href=url(`Halo Karya Likas, saya butuh custom ${jenis.toLowerCase()}.\nUkuran (P x L x T): ${u}\nBahan: ${bahan.join(", ")||"-"}\nWarna: ${warna.join(", ")}\nCatatan: ${$("note").value||"-"}`)}
+function render(){$("jenis").innerHTML=J.map(v=>chip(v,v==jenis,"j")).join("");$("warna").innerHTML=Object.keys(C).map(v=>chip(v,warna.includes(v),"w","sw",`style="background:${C[v]}" aria-label="${v}" title="${v}"`)).join("");$("bahan").innerHTML=B.map(v=>chip(v,bahan.includes(v),"b")).join("");
+$("filter").innerHTML=["Semua",...new Set(D.map(p=>p[1]))].map(v=>chip(v,v==kat,"f")).join("");
+$("list").innerHTML=D.filter(p=>kat=="Semua"||p[1]==kat).map(p=>`<div class="box p"><img src="${p[2]}" alt="${p[0]}" loading="lazy"><b>${p[0]}</b><a class="btn" target="_blank" rel="noopener" href="${url(`Halo Karya Likas, saya tertarik dengan ${p[0]}. Mohon info harga, ukuran, dan bahan.`)}">Tanya harga</a></div>`).join("");draw()}
+document.addEventListener("click",e=>{if(e.target.tagName=="IMG"&&e.target.id!="big"){$("big").src=e.target.src;$("big").alt=e.target.alt;$("dlg").showModal();return}
+const t=e.target.closest("[data-k]");if(!t)return;const{k,v}=t.dataset,flip=a=>a.includes(v)?a.filter(x=>x!=v):[...a,v];
+if(k=="j"){jenis=v;const d={Ayunan:[200,120,200],Jungkitan:[250,40,80],"Set outdoor":[350,250,280]}[v];["P","L","T"].forEach((i,n)=>$(i).value=d[n])}
+if(k=="w"){const n=flip(warna);if(n.length)warna=n}if(k=="b")bahan=flip(bahan);if(k=="f")kat=v;render()});
+["P","L","T","note"].forEach(i=>$(i).oninput=draw);
+const R=document.documentElement;try{const s=localStorage.getItem("tema");if(s)R.dataset.theme=s}catch(e){}
+$("tema").onclick=()=>{const dark=R.dataset.theme?R.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;R.dataset.theme=dark?"light":"dark";try{localStorage.setItem("tema",R.dataset.theme)}catch(e){}};
+$("hero").innerHTML=[1,6,9].map(i=>`<img src="${D[i][2]}" alt="${D[i][0]}">`).join("");render();
+</script></body></html>
